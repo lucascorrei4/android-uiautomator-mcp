@@ -27,7 +27,18 @@
     "typescript",
     "developer-tools"
   ],
-  "author": "Lucas Correia",
+  "author": {
+    "name": "Lucas Correia",
+    "url": "https://github.com/lucascorrei4"
+  },
+  "homepage": "https://github.com/lucascorrei4/android-uiautomator-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucascorrei4/android-uiautomator-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucascorrei4/android-uiautomator-mcp/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   },
